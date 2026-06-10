@@ -1,0 +1,14 @@
+[
+  {
+    "file": "fa_salam-donya.md",
+    "title": "سلام دنیا؛ چرا بلاگم روی گیت‌هابه؟",
+    "date": "2026-06-10",
+    "summary": "اولین پست؛ و توضیح این‌که چرا این بلاگ نه وردپرس داره، نه سرور، نه دیتابیس."
+  },
+  {
+    "file": "en_hello-world.md",
+    "title": "Hello World: why this blog lives on GitHub",
+    "date": "2026-06-10",
+    "summary": "The first post, and the story of a blog with no server, no database and no admin panel."
+  }
+]
